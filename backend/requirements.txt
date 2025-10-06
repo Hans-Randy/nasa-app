@@ -1,0 +1,11 @@
+dask
+flask
+flask-cors
+joblib
+pandas
+numpy
+xarray
+netcdf4
+scikit-learn
+lightgbm
+requests
